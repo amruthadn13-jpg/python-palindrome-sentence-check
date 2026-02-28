@@ -1,0 +1,12 @@
+user_input=input("Enter a word or a sentence: \n")
+user_lower=user_input.lower()
+space_user=user_lower.replace(" ","")
+new_word=space_user[::-1]
+if space_user==new_word:
+    print("It is a Palindrome")
+else:
+    print("It is not a Palindrome")
+
+
+
+
